@@ -1,0 +1,64 @@
+.container3 {
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+    background-color: whitesmoke;
+}
+.name{
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 32px;
+margin-left: 50px;
+}
+.ppp{
+    font-family: serif;
+    font-weight: 400;
+    font-size: 22px;
+    color: #A9A9AA;
+    margin-left: 10px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.ppp1{
+    font-family: serif;
+    font-weight: 400;
+    font-size: 16px;  
+    margin-left: 50px;
+}
+.ppp2{
+    margin-left: 50px;
+}
+.ppp3{
+    margin-left: 50px;
+}
+.ppp4{
+    margin-left: 50px;
+}
+.ppp5{
+    margin-left: 50px;
+}
+.ppnarx{
+    font-family: serif;
+    font-weight: 700;
+    font-size: 16px;  
+    margin-left: 50px;
+}
+.pptugma{
+width: 300px;
+height: 65px;
+border-radius: 12px;
+background-color: #656293;
+border: 0;
+margin-left: 50px;
+}
+.container3:hover{
+    background-color: #656293;
+}
+.pptugma:hover{
+background-color: wheat;
+}
+.Cardd{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+}

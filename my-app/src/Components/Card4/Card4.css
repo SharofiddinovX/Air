@@ -1,0 +1,42 @@
+.d{
+    width: 255px;
+    height: 251px;
+    border-radius: 10px;
+    background-color: whitesmoke;
+    /* display: flex; */
+    justify-content: center;
+    flex-direction: column;
+    /* margin-top: 50px; */
+/* margin-top: 5px; */
+}
+.img4{
+    width: 230px;
+    height: 189px;
+    margin-left: 10px;
+
+}
+.Card4p{
+    text-align: center;
+}
+.sdf11{
+    display: flex;
+    justify-content: space-around;
+    display: flex;
+    justify-content: center;
+gap: 80px;
+}
+
+.sdf11{
+    display: flex;
+ /* align-items: center; */
+ /* justify-content: center;*/
+ margin-left: 120px;
+ margin-top: 50px;
+}
+.sdf11 p{
+    text-align: center;
+}
+
+.App3 {
+    display: flex;
+}

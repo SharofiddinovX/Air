@@ -1,0 +1,12 @@
+.container2{
+    /* display: flex; */
+    
+}
+.p11{
+    width: 463px;
+       
+}
+.App{
+    display: flex;
+   justify-content: space-evenly;
+}
